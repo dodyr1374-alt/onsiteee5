@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+
+box-sizing: border-box;
+}
+
+#header{
+    height: 90vh;
+    background-color: rgb(46, 80, 66);
+}
+.bnt1{
+    background-color:rgb(236, 236, 72) ;
+}
+button{
+    border-radius: 20px;
+}
+/* -------------shop-------------------------- */
+#shop{
+    height: 100vh;
+    padding-top: 100px;
+}
+.post{
+        position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    z-index: 2;
+}
+.post:hover .layer{
+    height: 80%;
+}
+.layer{
+    text-align: center;
+      height: 0;
+      width: 100%;
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      overflow: hidden;
+      /* background-color: green; */
+     background-color: rgb(206, 223, 243);;
+     transition: all ease 1s;
+     
+    
+}
+.img {
+    position: relative;
+    z-index: 3;
+}
+
+#textimonals{
+    height: 100vh;
+}
+#blog{
+    background-color: rgb(201, 207, 209);
+    height: 100vh;
+}
+
+#aboutus{
+    height: 100vh;
+}
+#aboutus .hero{
+    padding-top: 100px;
+}
